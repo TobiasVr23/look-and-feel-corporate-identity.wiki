@@ -10,10 +10,12 @@ Daarna ben ik gaan schetsen zodat ik een voorbeeld heb hoe ik dit formulier in d
 
 ## Bouwen
 Hierna ben ik gaan bouwen, dit is de html die ik ervoor gebruikt heb:
+
 ![Schermopname (37)](https://user-images.githubusercontent.com/112855854/213148955-86a4b611-a2fe-468e-b005-60e34d5c452a.png)
 
 ## Integreren
 Ik heb voor het eerst JavaScript gebruikt, Dit is de code om het formulier te laten verschijnen door op de "post je plant" knop te klikken.
+
 ![Schermopname (38)](https://user-images.githubusercontent.com/112855854/213149017-0d6dff5d-2550-4fbd-bee5-01362cfdc756.png)
 
 ## Testen
